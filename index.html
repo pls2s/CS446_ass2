@@ -181,13 +181,18 @@
 
   .meta{
     display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-columns:repeat(3,minmax(0,1fr));
     gap:16px;
     margin-top:20px;
   }
   .meta dd{
     font-size:14px;font-weight:500;
     font-variant-numeric:tabular-nums;
+  }
+  .meta dd.host{
+    font-family:var(--mono);
+    font-size:13.5px;font-weight:600;
+    letter-spacing:-.01em;
   }
 
   /* ---------- ท้ายบัตร ---------- */
@@ -314,6 +319,10 @@
         <div>
           <dt class="label">Year</dt>
           <dd>ชั้นปีที่ 4</dd>
+        </div>
+        <div>
+          <dt class="label">Server</dt>
+          <dd class="host">Machine-pls2s</dd>
         </div>
       </dl>
     </div>
